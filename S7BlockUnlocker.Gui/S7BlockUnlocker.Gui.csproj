@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>S7Unblocker</AssemblyName>
+    <RootNamespace>S7BlockUnlocker.Gui</RootNamespace>
+    <Product>S7 Unblocker</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\S7BlockUnlocker\S7BlockUnlocker.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\gram.png" LogicalName="donation.gram.png" />
+    <EmbeddedResource Include="Assets\usdt_ton.png" LogicalName="donation.usdt_ton.png" />
+    <EmbeddedResource Include="Assets\usdt_trc20.png" LogicalName="donation.usdt_trc20.png" />
+  </ItemGroup>
+
+</Project>

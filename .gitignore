@@ -1,0 +1,28 @@
+# --- Vendor proprietary reference assemblies: NEVER commit ---
+Siemens.Automation.*/
+DECOMPILED/
+decompiled/
+
+# --- Images/dumps from real devices (third-party data) ---
+*.e01
+*.bin
+*.mmc
+*.dbf
+Generic-*
+
+# --- .NET build ---
+bin/
+obj/
+publish*/
+*.user
+.vs/
+
+# --- Internal research notes: do NOT publish (decompilation / client data) ---
+*PROGRESS*.md
+*.bak
+
+# --- Russian README: not published ---
+README.ru.md
+
+# --- Misc ---
+*.log

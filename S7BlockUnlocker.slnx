@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="S7BlockUnlocker.Gui/S7BlockUnlocker.Gui.csproj" />
+  <Project Path="S7BlockUnlocker/S7BlockUnlocker.csproj" />
+</Solution>
